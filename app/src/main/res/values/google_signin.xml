@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- IMPORTANTE: Reemplaza este valor con tu Web Client ID de Firebase Console -->
+    <!-- Ve a Firebase Console > Project Settings > General > Web SDK configuration -->
+    <!-- O en google-services.json busca oauth_client donde client_type es 3 -->
+    <string name="default_web_client_id" translatable="false">YOUR_WEB_CLIENT_ID_HERE</string>
+</resources>
+

@@ -1,0 +1,127 @@
+<resources>
+    <string name="app_name">Monitor de Combustible</string>
+    
+    <!-- Login -->
+    <string name="login_title">Bienvenido</string>
+    <string name="login_subtitle">Monitorea el consumo de combustible de tus vehículos</string>
+    <string name="email">Correo electrónico</string>
+    <string name="password">Contraseña</string>
+    <string name="login">Iniciar sesión</string>
+    <string name="login_with_google">Continuar con Google</string>
+    <string name="no_account">¿No tienes cuenta?</string>
+    <string name="register">Registrarse</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    
+    <!-- Register -->
+    <string name="register_title">Crear cuenta</string>
+    <string name="name">Nombre completo</string>
+    <string name="confirm_password">Confirmar contraseña</string>
+    <string name="have_account">¿Ya tienes cuenta?</string>
+    <string name="create_account">Crear cuenta</string>
+    
+    <!-- Navigation -->
+    <string name="nav_vehicles">Mis Vehículos</string>
+    <string name="nav_records">Registros</string>
+    <string name="nav_summary">Resumen</string>
+    <string name="nav_logout">Cerrar sesión</string>
+    <string name="open_drawer">Abrir menú</string>
+    <string name="close_drawer">Cerrar menú</string>
+    
+    <!-- Vehicles -->
+    <string name="vehicles_title">Mis Vehículos</string>
+    <string name="add_vehicle">Agregar Vehículo</string>
+    <string name="edit_vehicle">Editar Vehículo</string>
+    <string name="delete_vehicle">Eliminar Vehículo</string>
+    <string name="vehicle_nickname">Nombre del vehículo</string>
+    <string name="vehicle_plate">Placa</string>
+    <string name="vehicle_brand_model">Marca / Modelo</string>
+    <string name="vehicle_year">Año de fabricación</string>
+    <string name="vehicle_last_review">Última revisión técnica</string>
+    <string name="no_vehicles">No tienes vehículos registrados</string>
+    <string name="add_first_vehicle">Agrega tu primer vehículo para comenzar</string>
+    <string name="generate_qr">Generar código QR</string>
+    
+    <!-- Fuel Records -->
+    <string name="records_title">Registros de Combustible</string>
+    <string name="add_record">Agregar Registro</string>
+    <string name="edit_record">Editar Registro</string>
+    <string name="delete_record">Eliminar Registro</string>
+    <string name="record_id">ID Registro</string>
+    <string name="record_vehicle">Vehículo</string>
+    <string name="record_date">Fecha</string>
+    <string name="record_liters">Litros cargados</string>
+    <string name="record_mileage">Kilometraje actual</string>
+    <string name="record_price">Precio total</string>
+    <string name="record_fuel_type">Tipo de combustible</string>
+    <string name="no_records">No hay registros de combustible</string>
+    <string name="add_first_record">Agrega tu primer registro</string>
+    <string name="filter_by_vehicle">Filtrar por vehículo</string>
+    <string name="filter_by_date">Filtrar por fecha</string>
+    <string name="all_vehicles">Todos los vehículos</string>
+    
+    <!-- Fuel Types -->
+    <string name="fuel_gasoline">Gasolina</string>
+    <string name="fuel_glp">GLP</string>
+    <string name="fuel_gnv">GNV</string>
+    
+    <!-- Summary -->
+    <string name="summary_title">Resumen</string>
+    <string name="liters_per_month">Litros consumidos por mes</string>
+    <string name="fuel_type_distribution">Proporción por tipo de combustible</string>
+    <string name="no_data">No hay datos para mostrar</string>
+    <string name="add_records_first">Agrega registros de combustible para ver estadísticas</string>
+    
+    <!-- QR Code -->
+    <string name="qr_title">Código QR para Revisión Técnica</string>
+    <string name="qr_vehicle">Vehículo:</string>
+    <string name="qr_plate">Placa:</string>
+    <string name="qr_mileage">Último kilometraje:</string>
+    <string name="qr_last_review">Última revisión:</string>
+    <string name="close">Cerrar</string>
+    
+    <!-- Common -->
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete">Eliminar</string>
+    <string name="confirm">Confirmar</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+    <string name="ok">OK</string>
+    <string name="error">Error</string>
+    <string name="success">Éxito</string>
+    <string name="loading">Cargando...</string>
+    <string name="select_date">Seleccionar fecha</string>
+    
+    <!-- Validation Messages -->
+    <string name="error_empty_field">Este campo es obligatorio</string>
+    <string name="error_invalid_email">Correo electrónico inválido</string>
+    <string name="error_short_password">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="error_passwords_not_match">Las contraseñas no coinciden</string>
+    <string name="error_invalid_plate">Formato de placa inválido (Ej: ABC-123)</string>
+    <string name="error_invalid_year">Año inválido</string>
+    <string name="error_mileage_lower">El kilometraje debe ser mayor al último registro</string>
+    <string name="error_login_failed">Error al iniciar sesión</string>
+    <string name="error_register_failed">Error al crear la cuenta</string>
+    <string name="error_network">Error de conexión. Verifica tu internet</string>
+    
+    <!-- Success Messages -->
+    <string name="success_login">Sesión iniciada correctamente</string>
+    <string name="success_register">Cuenta creada correctamente</string>
+    <string name="success_vehicle_saved">Vehículo guardado correctamente</string>
+    <string name="success_vehicle_deleted">Vehículo eliminado correctamente</string>
+    <string name="success_record_saved">Registro guardado correctamente</string>
+    <string name="success_record_deleted">Registro eliminado correctamente</string>
+    <string name="success_logout">Sesión cerrada correctamente</string>
+    
+    <!-- Confirmation Messages -->
+    <string name="confirm_delete_vehicle">¿Estás seguro de eliminar este vehículo?</string>
+    <string name="confirm_delete_vehicle_message">Se eliminarán también todos los registros asociados</string>
+    <string name="confirm_delete_record">¿Estás seguro de eliminar este registro?</string>
+    <string name="confirm_logout">¿Estás seguro de cerrar sesión?</string>
+    
+    <!-- Formats -->
+    <string name="km_format">%d km</string>
+    <string name="liters_format">%.2f L</string>
+    <string name="price_format">S/ %.2f</string>
+    <string name="year_format">Año %d</string>
+</resources>
